@@ -1,0 +1,169 @@
+# Additional Website Edits for Yunora (Keep Existing Content and Pages Intact)
+
+**Important:**
+Do not change the existing website content, products, or page structure. Only apply the following UI and functionality improvements to make the website more professional.
+
+---
+
+# 1. Authentication System Improvements
+
+The Login and Registration system must work exactly like a real ecommerce platform.
+
+### Registration
+
+When a user registers, store:
+
+* Full Name
+* Email Address
+* Mobile Number
+* Password
+
+### Login
+
+* Users must only be able to log in using the exact email and password they registered with.
+* Incorrect email or password should display an error and prevent login.
+
+### User Profile
+
+After successful login, the profile page should automatically display:
+
+* Name
+* Email
+* Mobile Number
+* Saved account information
+
+The profile data should match exactly what the user entered during registration.
+
+### Google Login
+
+"Continue with Google" must function like a real Google authentication system.
+
+When a user clicks Google Login:
+
+* Open Google account selection.
+* Use the Google account available on the user's device.
+* Sign in with the selected account.
+* Automatically create or access the user's profile.
+
+Everything must work properly and securely.
+
+---
+
+# 2. Header Redesign
+
+Make the entire header transparent.
+
+### Header Style Requirements
+
+Use the attached screenshot as inspiration.
+
+Requirements:
+
+* Fully transparent header.
+* Logo positioned exactly in the center.
+* Hamburger menu icon on the left.
+* Search and Wishlist icons on the right.
+* Premium and minimal appearance.
+* Sticky header.
+* Smooth animations.
+
+### Mobile Menu
+
+When clicking the three-line menu icon:
+
+* Open navigation drawer.
+* Display all page links.
+* Smooth opening and closing animation.
+
+---
+
+# 3. Reference Website for Header and Layout
+
+Reference:
+
+https://www.vjfurnishings.com/
+
+Study only the following:
+
+* Transparent header style.
+* Centered logo layout.
+* Navigation drawer behavior.
+* Desktop and mobile responsiveness.
+* Overall premium feel.
+
+Do NOT copy their content.
+
+---
+
+# 4. Homepage Improvements
+
+Keep all existing content exactly the same.
+
+Only improve presentation.
+
+### Hero Section
+
+Add a full-width background slider.
+
+Requirements:
+
+* 5 background slides.
+* Auto-change every 5 seconds.
+* Smooth transitions.
+* Furniture and furnishing related visuals.
+
+One slide can include:
+
+* Cinematic motion effect or video-style background.
+
+The hero section should feel luxurious and modern.
+
+---
+
+# 5. Homepage Structure
+
+Like the reference website:
+
+* Homepage should finish within approximately 4 scroll sections.
+* Maintain all existing Yunora content.
+* Improve spacing and visual hierarchy.
+* Premium typography.
+* Smooth scrolling.
+* Better product arrangement.
+
+---
+
+# 6. Product Sections
+
+Keep all existing product information.
+
+Only improve:
+
+* Card design.
+* Product arrangement.
+* Hover effects.
+* Spacing.
+* Overall professional appearance.
+
+---
+
+# 7. Performance
+
+Everything must be:
+
+* Fast.
+* Smooth.
+* Fully responsive.
+* Mobile-first.
+* Error-free.
+
+---
+
+# Important Instructions
+
+✔ Keep all current Yunora content unchanged.
+✔ Keep all existing products unchanged.
+✔ Keep all existing pages unchanged.
+✔ Only redesign the UI and improve functionality.
+✔ Do not remove any existing data.
+✔ Maintain a premium luxury furnishing brand feel throughout the website.
