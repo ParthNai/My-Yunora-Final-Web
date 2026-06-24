@@ -1,0 +1,137 @@
+# Important Fix Instructions for Yunora Website
+
+**Do NOT remove any previously working features.**
+
+The recent UI changes improved the homepage design, but many existing features and pages have disappeared. Restore everything that was previously available and only apply visual improvements without deleting functionality.
+
+---
+
+# 1. Restore All Previously Working Features
+
+Bring back everything that was already working before the recent redesign, including:
+
+* Product pages
+* Cart page
+* Wishlist
+* Account/Profile page
+* Login and Signup system
+* Warranty section
+* Warranty registration page
+* Warranty policy page
+* Product details layout
+* Product reviews
+* Existing navigation pages
+* Existing functionality
+
+Nothing that previously existed should be removed.
+
+---
+
+# 2. Restore Premium Logo Preloader
+
+The old preloader was much better.
+
+Bring back:
+
+* Dark background.
+* Blurred luxury living room / hall image in the background.
+* Smooth logo animation.
+* Premium appearance.
+* Fast loading.
+
+Keep the previous preloader style instead of removing it.
+
+---
+
+# 3. Brand Color Update
+
+Use Yunora's official accent color everywhere:
+
+```css
+#ff784d
+```
+
+Apply this color consistently to:
+
+* Buttons
+* Active states
+* Links
+* Hover effects
+* Highlights
+* Icons where appropriate
+
+Maintain a premium white and neutral theme while using this accent color.
+
+---
+
+# 4. Header Improvements
+
+Keep the new transparent header design because it looks good.
+
+However:
+
+### Replace text logo with the actual Yunora logo image.
+
+Header structure:
+
+Left:
+
+* Hamburger menu
+
+Center:
+
+* Yunora logo image
+
+Right:
+
+* Search
+* Wishlist
+* Cart
+* Account
+
+Header should remain:
+
+* Transparent
+* Sticky
+* Responsive
+* Smooth
+
+---
+
+# 5. Mobile Menu
+
+Keep the side menu style but ensure all pages remain accessible.
+
+Do not remove:
+
+* Cart
+* Wishlist
+* Account
+* Shop categories
+* Existing pages
+
+---
+
+# 6. Preserve Existing Content
+
+Do NOT change:
+
+* Product information
+* Existing descriptions
+* Product layouts
+* Warranty content
+* Existing pages
+
+Only improve the UI.
+
+---
+
+# 7. Main Rule
+
+### Never delete existing pages or features when redesigning.
+
+Always follow this principle:
+
+**"UI improvements only — functionality and existing content must remain untouched."**
+
+The previous functionality was correct and should be restored exactly as before.
